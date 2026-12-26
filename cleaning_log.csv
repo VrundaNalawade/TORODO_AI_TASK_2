@@ -1,0 +1,5 @@
+step,operation,input_file,rows_before,rows_after,details
+1,Load extracted vibration feature dataset,loom_vibration_features.csv,207,207,"Dataset contains recording_id, sample_rate, RMS, Peak, Peak_RMS, and label."
+2,Check missing values,loom_vibration_features.csv,207,207,Six rows have missing label values; feature columns are reported complete.
+3,Remove rows with missing required values,loom_vibration_features.csv,207,201,"Removed the six rows with missing labels; retained rows with complete RMS, Peak, Peak_RMS, and label values."
+4,Save cleaned feature dataset,loom_vibration_features.csv,207,201,Expected output: loom_vibration_features_clean.csv with six columns.

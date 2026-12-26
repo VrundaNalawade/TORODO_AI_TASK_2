@@ -1,0 +1,16 @@
+TORODO AI - TASK 2
+LOOM FAULT CLASSIFICATION REPORT
+
+Model: Random Forest Classifier
+Accuracy: 75.61%
+
+              precision    recall  f1-score   support
+
+Bearing Wear       0.00      0.00      0.00         6
+   Belt Slip       0.67      0.50      0.57         4
+Misalignment       1.00      1.00      1.00         6
+      Normal       0.74      0.92      0.82        25
+
+    accuracy                           0.76        41
+   macro avg       0.60      0.60      0.60        41
+weighted avg       0.66      0.76      0.70        41
